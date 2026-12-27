@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support — EdgePad</title>
+  <style>
+    :root {
+      --bg: #16161a;
+      --card: rgba(255, 255, 255, 0.04);
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #f2f2f7;
+      --muted: #a1a1aa;
+      --accent: #5ac8fa;
+      --accent-soft: rgba(90, 200, 250, 0.14);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(900px 420px at 50% -80px, rgba(90, 200, 250, 0.16), transparent 70%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+
+    header {
+      margin-bottom: 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 32px;
+      line-height: 1.2;
+      font-weight: 700;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    section {
+      margin-bottom: 28px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 19px;
+      font-weight: 650;
+      color: #ffffff;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: #d4d4d8;
+    }
+
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      color: #d4d4d8;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: #f4f4f5;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 44px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="badge">EdgePad for Mac</span>
+      <h1>EdgePad Support</h1>
+      <p>Hold the key, then touch the edge of your trackpad.</p>
+    </header>
+
+    <section>
+      <h2>Nothing happens when I hold the key</h2>
+      <ul>
+        <li>The default is the <strong>right</strong> Command key, held for about half a second. You can choose another key in Settings.</li>
+        <li>Check that Enabled is ticked in EdgePad's menu.</li>
+        <li>Pressing another key at the same time closes the pad, so that shortcuts keep working.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>The screen is too dark</h2>
+      <p>Choose Reset Dimming in EdgePad's menu. Quitting EdgePad also removes all dimming. EdgePad darkens the picture and doesn't change the backlight. Use only one dimming app at a time.</p>
+    </section>
+
+    <section>
+      <h2>The volume can't be changed</h2>
+      <p>Some outputs, such as many HDMI and DisplayPort monitors, don't let the Mac change their volume. Use the monitor's own controls.</p>
+    </section>
+
+    <section>
+      <h2>The music buttons don't work</h2>
+      <ul>
+        <li>They work with Apple Music only, and Music must be open.</li>
+        <li>If you didn't allow access, turn it on in System Settings, Privacy &amp; Security, Automation.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p><a href="mailto:theredarrowapp@gmail.com">theredarrowapp@gmail.com</a></p>
+    </section>
+  </main>
+</body>
+</html>
